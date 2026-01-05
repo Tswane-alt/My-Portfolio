@@ -4,11 +4,86 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
-    <header>
-        <src img="image.png"></src>
-    </header>
+    <style>
+        header{
+            display:flex;
+            justify-content: space-between;
+            background-color: aquamarine;
+
+        }
+        ul
+        {
+            display: flex;
+            justify-content: space-between;
+
+        }
+        li{
+            padding-left: 50px;
+            
+        }
+        
+    </style>
+   
 </head>
 <body>
+    <header>
+     <nav>
+        <h1>Pauline Maphutha</h1>
+        <ul>
+        <src img="image.png"></src>
+        <li><a href="#About">About me</a></li>
+        <li><a href="#Skills">Skills</a></li>
+        <li><a href="#Projects">Projects</a></li>
+        <li><a href="#Contact">Contact</a></li>
+        
+        </ul>
+    </nav>
+</header>
+ 
+<section id="hero">
+    <h3>Hello I am</h3>
+    <h1>Pauline</h1>
     
+    <p>Web Developer | Aspiring Software Engineer | Virtual Assistant</p>
+    </section>
+
+    <section id="About">
+    <h3>Get to know all</h3>
+    <h1>About Me</h1>
+    <div class="about_content">
+    <p>I am currently in school studying business IT. I aspire to be a software engineer and value family, beauty and hardwork.  </p>
+    </div>
+    </section>
+
+    <section id="skills">
+        <h3>My Skills</h3>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h4>Frontend Development</h4>
+                <p>HTML, CSS, JavaScript, React, Responsive Design</p>
+            </div>
+            <div class="skill-card">
+                <h4>Backend Development</h4>
+                <p>Node.js, Python, SQL, Firebase, APIs</p>
+            </div>
+            <div class="skill-card">
+                <h4>Design</h4>
+                <p>UI/UX Design, Figma, Canva</p>
+            </div>
+            <div class="skill-card">
+                <h4>Tools & Others</h4>
+                <p>Git, GitHub, VS Code, Agile Methodologies</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Contact">
+    <h1>Contact me</h1>
+    <div class="contact_content">
+    <a href="maphuthapauline@icloud.com">Email: maphuthapauline@icloud.com</a>
+    <a href="https://github.com/Tswane-alt">Github</a>
+    <a href="www.linkedin.com/in/pauline-maphutha-234463274">Linkedin</a>
+    </div>
+    </section>
 </body>
 </html>
